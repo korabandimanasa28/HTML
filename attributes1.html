@@ -1,0 +1,351 @@
+<!-- 1A.GLOBAL ATTRIBUTES -->
+<html>
+<body>
+
+    <p id="demo"
+       class="text"
+       style="color: deeppink; font-size: 25px;"
+       title="This is a paragraph"
+       lang="en"
+       dir="ltr"
+       contenteditable="true"
+       draggable="true"
+       spellcheck="true"
+       translate="no"
+       data-info="student">
+
+       Hello! Welcome to HTML.
+
+    </p>
+
+</body>
+</html>
+
+<!-- 1B.VISIBILITY AND STATE ATTRIBUTES -->
+
+<html>
+<body>
+
+    <p hidden>This paragraph is hidden.</p>
+
+    <input type="text" value="Cannot edit" readonly>
+
+    <br><br>
+
+    <input type="text" value="Disabled" disabled>
+
+    <br><br>
+
+    <button disabled>Click Me</button>
+
+    <br><br>
+
+    <button accesskey="s">Save (Alt + S)</button>
+
+    <br><br>
+
+    <p tabindex="0">Press Tab to focus on this paragraph.</p>
+
+</body>
+</html>
+
+
+<!-- 2A. ANCHOR AND LINK ATTRIBUTES -->
+ <html>
+<body>
+
+    <a href="https://www.google.com"
+       target="_blank"
+       rel="noopener"
+       hreflang="en"
+       type="text/html"
+       referrerpolicy="no-referrer">
+
+       Open Google
+
+    </a>
+
+</body>
+</html>
+
+<!-- 2B. SPECIAL CODE - DOWNLOAD AND PINK -->
+ <html>
+<body>
+
+    <a href="sample.txt" download="myfile.txt">
+        Download File
+    </a>
+
+    <br><br>
+
+    <a href="https://www.google.com"
+       ping="https://example.com/ping">
+       Open Google with Ping
+    </a>
+
+</body>
+</html>
+
+<!-- 3A. Image attributes -->
+ <html>
+<body>
+
+    <img src="photo.jpg"
+         alt="Beautiful nature"
+         width="300"
+         height="200"
+         srcset="photo.jpg 1x"
+         sizes="300px"
+         loading="eager"
+         decoding="sync"
+         fetchpriority="high">
+
+</body>
+</html>
+
+
+<!-- 3B. Image map and cross-origin attributes -->
+<html>
+<body>
+
+    <img src="photo.jpg"
+         alt="Nature"
+         width="300"
+         height="200"
+         usemap="#naturemap"
+         crossorigin="anonymous">
+
+    <map name="naturemap">
+        <area shape="rect"
+              coords="0,0,150,200"
+              href="https://www.google.com"
+              alt="Google">
+    </map>
+
+    <br><br>
+
+    <a href="https://www.google.com">
+        <img src="photo.jpg"
+             alt="Clickable image"
+             width="150"
+             ismap>
+    </a>
+
+</body>
+</html>
+
+<!-- 4A. Form attributes -->
+<html>
+<body>
+
+    <form action="submit.php"
+          method="get"
+          enctype="application/x-www-form-urlencoded"
+          target="_blank"
+          autocomplete="on"
+          accept-charset="UTF-8"
+          name="myform"
+          rel="noopener">
+
+        <label>Name:</label>
+        <input type="text" name="username">
+
+        <br><br>
+
+        <input type="submit" value="Submit">
+
+    </form>
+
+    <br>
+
+    <form action="submit.php" novalidate>
+        <input type="email" name="email">
+        <input type="submit" value="Submit without validation">
+    </form>
+
+</body>
+</html>
+
+<!-- 4B. Form validation attributes -->
+<html>
+<body>
+
+    <form action="submit.php"
+          method="get"
+          enctype="application/x-www-form-urlencoded"
+          target="_blank"
+          autocomplete="on"
+          accept-charset="UTF-8"
+          name="myform"
+          rel="noopener">
+
+        <label>Name:</label>
+        <input type="text" name="username">
+
+        <br><br>
+
+        <input type="submit" value="Submit">
+
+    </form>
+
+    <br>
+
+    <form action="submit.php" novalidate>
+        <input type="email" name="email">
+        <input type="submit" value="Submit without validation">
+    </form>
+
+</body>
+</html>
+
+<!-- 5A. Normal input attributes -->
+<html>
+<body>
+
+    <form>
+
+        Name:
+        <input type="text"
+               name="username"
+               value="Manasa"
+               placeholder="Enter name"
+               size="25"
+               minlength="3"
+               maxlength="20"
+               autocomplete="on"
+               autofocus>
+
+        <br><br>
+
+        Age:
+        <input type="number"
+               min="18"
+               max="60"
+               step="2">
+
+        <br><br>
+
+        Email:
+        <input type="email"
+               required>
+
+        <br><br>
+
+        Phone:
+        <input type="text"
+               pattern="[0-9]{10}"
+               placeholder="10 digit number">
+
+        <br><br>
+
+        <input type="submit" value="Submit">
+
+    </form>
+
+</body>
+</html>
+
+
+<!-- 5B.Special code – Checkbox, radio and file attributes -->
+<html>
+<body>
+
+    <form>
+
+        <input type="checkbox" name="course"
+               value="HTML" checked>
+        HTML
+
+        <br><br>
+
+        <input type="radio" name="gender"
+               value="Female" checked>
+        Female
+
+        <br><br>
+
+        <input type="file"
+               accept=".jpg,.png"
+               multiple>
+
+        <br><br>
+
+        <input type="file"
+               accept="image/*"
+               capture="environment">
+
+        <br><br>
+
+        <input type="text" value="Read only"
+               readonly>
+
+        <br><br>
+
+        <input type="text" value="Disabled"
+               disabled>
+
+        <br><br>
+
+        <input type="text" list="courses"
+               placeholder="Choose course">
+
+        <datalist id="courses">
+            <option value="HTML">
+            <option value="CSS">
+            <option value="Python">
+        </datalist>
+
+    </form>
+
+</body>
+</html>
+
+<!-- 6A.Main code – Normal textarea attributes -->
+ <html>
+<body>
+
+    <form>
+
+        <textarea name="message"
+                  rows="5"
+                  cols="35"
+                  placeholder="Enter your message"
+                  minlength="5"
+                  maxlength="100"
+                  wrap="soft"
+                  autofocus>
+        </textarea>
+
+        <br><br>
+
+        <input type="submit" value="Submit">
+
+    </form>
+
+</body>
+</html>
+
+<!--6B. Special code – Readonly, disabled and required  -->
+<html>
+<body>
+
+    <form>
+
+        <textarea rows="3" cols="30"
+                  readonly>Cannot edit this text</textarea>
+
+        <br><br>
+
+        <textarea rows="3" cols="30"
+                  disabled>Disabled text</textarea>
+
+        <br><br>
+
+        <textarea rows="3" cols="30"
+                  required
+                  placeholder="This field is required"></textarea>
+
+    </form>
+
+</body>
+</html>
