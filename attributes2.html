@@ -1,0 +1,259 @@
+<!-- 7A.Main code – Select and option attributes -->
+<html>
+<body>
+    <form>
+        <label>Select your course:</label>
+
+        <select name="course"
+                size="3"
+                required>
+
+            <option value="html" selected label="HTML">
+                HTML
+            </option>
+
+            <option value="css" label="CSS">
+                CSS
+            </option>
+
+            <option value="python" label="Python">
+                Python
+            </option>
+
+        </select>
+
+        <br><br>
+
+        <input type="submit" value="Submit">
+
+    </form>
+</body>
+</html>
+
+<!-- 7b.Special code – Multiple and disabled -->
+<html>
+<body>
+
+    <label>Select multiple subjects:</label>
+
+    <select name="subjects" multiple size="3">
+        <option value="math" selected>Maths</option>
+        <option value="science">Science</option>
+        <option value="english">English</option>
+    </select>
+
+    <br><br>
+
+    <label>Disabled selection:</label>
+
+    <select disabled>
+        <option>Not available</option>
+    </select>
+
+    <br><br>
+
+    <form id="myform"></form>
+
+    <select name="city" form="myform">
+        <option value="nellore">Nellore</option>
+        <option value="tirupati">Tirupati</option>
+    </select>
+
+</body>
+</html>
+
+<!-- 8A.Normal button attributes -->
+<html>
+<body>
+
+    <form id="myform">
+
+        <button type="button"
+                name="click"
+                value="hello"
+                autofocus>
+            Click Me
+        </button>
+
+        <br><br>
+
+        <button type="submit"
+                name="submit"
+                value="save">
+            Submit
+        </button>
+
+    </form>
+
+</body>
+</html>
+
+<!-- 8B.Disabled and form submission attributes -->
+<html>
+<body>
+
+    <form id="myform" action="submit.php" method="get">
+
+        <input type="text" name="username"
+               placeholder="Enter name">
+
+        <br><br>
+
+        <button type="submit"
+                name="save"
+                value="yes"
+                form="myform"
+                formaction="save.php"
+                formenctype="multipart/form-data"
+                formmethod="post"
+                formtarget="_blank"
+                formnovalidate>
+            Save
+        </button>
+
+        <br><br>
+
+        <button type="button" disabled>
+            Disabled Button
+        </button>
+
+    </form>
+
+</body>
+</html>
+
+<!-- 9.Table Attributes-->
+<html>
+<body>
+
+    <table border="1">
+
+        <tr>
+            <th colspan="2">Student Details</th>
+        </tr>
+
+        <tr>
+            <th rowspan="2" scope="rowgroup">Name</th>
+            <td headers="student-name">Manasa</td>
+        </tr>
+
+        <tr>
+            <td headers="student-name">Ebneser</td>
+        </tr>
+
+    </table>
+
+</body>
+</html>
+
+<!-- 10.List Attributes -->
+<html>
+<body>
+
+    <h3>Start Attribute</h3>
+    <ol start="5">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Python</li>
+    </ol>
+
+    <h3>Reversed Attribute</h3>
+    <ol reversed>
+        <li>Java</li>
+        <li>Python</li>
+        <li>C</li>
+    </ol>
+
+    <h3>Type Attribute</h3>
+    <ol type="A">
+        <li>Apple</li>
+        <li>Mango</li>
+        <li>Orange</li>
+    </ol>
+
+    <h3>Value Attribute</h3>
+    <ol>
+        <li value="10">HTML</li>
+        <li>CSS</li>
+        <li value="20">JavaScript</li>
+    </ol>
+
+</body>
+</html>
+
+<!-- 11A. AUDIO ATTRIBUTES -->
+<html>
+<body>
+
+    <h3>Audio</h3>
+
+    <audio src="music.mp3"
+           controls
+           autoplay
+           loop
+           muted
+           preload="auto">
+    </audio>
+
+</body>
+</html>
+
+
+<!-- 11B. VIDEO ATTRIBUTES -->
+<html>
+<body>
+
+    <h3>Video</h3>
+
+    <video src="video.mp4"
+           controls
+           width="400"
+           height="250"
+           poster="thumbnail.jpg"
+           playsinline
+           muted
+           loop
+           preload="metadata"
+           crossorigin="anonymous">
+    </video>
+
+</body>
+</html>
+
+<!-- 12A.HTML code-->
+<html>
+<head>
+
+    <script src="main.js"
+            type="text/javascript"
+            defer>
+    </script>
+
+    <script src="async.js" async></script>
+
+    <script src="module.js" type="module"></script>
+
+    <script src="legacy.js" nomodule></script>
+
+    <script src="external.js"
+            integrity="sha384-REPLACE_WITH_REAL_HASH"
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer"
+            fetchpriority="high"
+            blocking="render">
+    </script>
+
+</head>
+
+<body>
+
+    <h2>Script Attributes</h2>
+
+    <p id="demo">Waiting for JavaScript...</p>
+
+</body>
+</html>
+
+<!-- 12B.JavaScript code – main.js -->
+document.getElementById("demo").innerHTML =
+    "JavaScript Loaded Successfully!";
